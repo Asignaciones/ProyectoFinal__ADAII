@@ -1,0 +1,46 @@
+{
+  "tipos": [
+    {"nombre": "Agua", "indivisible": false, "volumen": 1},
+    {"nombre": "Kit Mercado", "indivisible": true, "volumen": 2},
+    {"nombre": "Kit Aseo", "indivisible": true, "volumen": 1},
+    {"nombre": "Kit Descanso", "indivisible": true, "volumen": 3}
+  ],
+  "prioridades": {"Crítica": 4, "Alta": 3, "Media": 2, "Baja": 1},
+  "centros": [
+    {"nombre": "C1 Norte", "despacho_max": 700,
+     "inventario": {"Agua": 500, "Kit Mercado": 80, "Kit Aseo": 60, "Kit Descanso": 40}},
+    {"nombre": "C2 Sur", "despacho_max": 500, "incompatibles": ["Kit Descanso"],
+     "inventario": {"Agua": 300, "Kit Mercado": 50, "Kit Aseo": 100, "Kit Descanso": 30}},
+    {"nombre": "C3 Oriente", "despacho_max": 450, "reserva": {"Agua": 20},
+     "inventario": {"Agua": 200, "Kit Mercado": 60, "Kit Aseo": 40, "Kit Descanso": 50}}
+  ],
+  "zonas": [
+    {"nombre": "Z1 Ladera", "poblacion": 400, "prioridad": "Crítica", "cobertura_minima": 0.5,
+     "demanda": {"Agua": 400, "Kit Mercado": 70, "Kit Aseo": 50, "Kit Descanso": 40}},
+    {"nombre": "Z2 Centro", "poblacion": 300, "prioridad": "Alta",
+     "demanda": {"Agua": 300, "Kit Mercado": 60, "Kit Aseo": 40, "Kit Descanso": 30}},
+    {"nombre": "Z3 Rio", "poblacion": 250, "prioridad": "Media",
+     "demanda": {"Agua": 250, "Kit Mercado": 50, "Kit Aseo": 30, "Kit Descanso": 20}},
+    {"nombre": "Z4 Rural", "poblacion": 200, "prioridad": "Baja",
+     "demanda": {"Agua": 200, "Kit Mercado": 40, "Kit Aseo": 30, "Kit Descanso": 20}},
+    {"nombre": "Z5 Puerto", "poblacion": 350, "prioridad": "Alta",
+     "demanda": {"Agua": 350, "Kit Mercado": 55, "Kit Aseo": 45, "Kit Descanso": 25}}
+  ],
+  "rutas": [
+    {"origen": "C1 Norte", "destino": "Z1 Ladera", "costo": 2, "capacidad": 400},
+    {"origen": "C1 Norte", "destino": "Z2 Centro", "costo": 3, "capacidad": 350},
+    {"origen": "C1 Norte", "destino": "Z3 Rio", "costo": 5, "capacidad": 300},
+    {"origen": "C1 Norte", "destino": "Z4 Rural", "costo": 8, "capacidad": 250},
+    {"origen": "C1 Norte", "destino": "Z5 Puerto", "costo": 4, "capacidad": 300},
+    {"origen": "C2 Sur", "destino": "Z1 Ladera", "costo": 6, "capacidad": 300},
+    {"origen": "C2 Sur", "destino": "Z2 Centro", "costo": 2, "capacidad": 400},
+    {"origen": "C2 Sur", "destino": "Z3 Rio", "costo": 3, "capacidad": 350},
+    {"origen": "C2 Sur", "destino": "Z4 Rural", "costo": 4, "capacidad": 300},
+    {"origen": "C2 Sur", "destino": "Z5 Puerto", "costo": 7, "capacidad": 250},
+    {"origen": "C3 Oriente", "destino": "Z1 Ladera", "costo": 5, "capacidad": 300},
+    {"origen": "C3 Oriente", "destino": "Z2 Centro", "costo": 6, "capacidad": 250},
+    {"origen": "C3 Oriente", "destino": "Z3 Rio", "costo": 2, "capacidad": 350},
+    {"origen": "C3 Oriente", "destino": "Z4 Rural", "costo": 3, "disponible": false, "capacidad": 300},
+    {"origen": "C3 Oriente", "destino": "Z5 Puerto", "costo": 2, "capacidad": 350}
+  ]
+}

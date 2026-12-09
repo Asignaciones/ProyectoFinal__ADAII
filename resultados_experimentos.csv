@@ -1,0 +1,4 @@
+Instancia,Centros,Zonas,Tipos,Rutas bloqueadas,Estado,Variables,Restricciones,Tiempo (s),Valor objetivo,Cobertura (%),Demanda no satisfecha (unid.),Costo transporte
+pequena,3,5,3,1,Optimal,42,41,0.465,26.3345,59.6,593.0,5303.0
+mediana,5,12,5,10,Optimal,230,138,0.041,82.6925,58.76,2123.0,8178.0
+grande,10,25,8,19,Optimal,1651,558,0.121,378.5496,53.31,8728.0,18852.0

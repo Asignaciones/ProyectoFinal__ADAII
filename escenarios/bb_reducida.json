@@ -1,0 +1,18 @@
+{
+  "tipos": [
+    {"nombre": "A", "indivisible": true, "volumen": 2},
+    {"nombre": "B", "indivisible": true, "volumen": 3}
+  ],
+  "prioridades": {"Crítica": 4, "Media": 2},
+  "centros": [
+    {"nombre": "C1", "despacho_max": 11, "inventario": {"A": 6, "B": 2}}
+  ],
+  "zonas": [
+    {"nombre": "Z1", "poblacion": 300, "prioridad": "Crítica", "demanda": {"A": 5, "B": 2}},
+    {"nombre": "Z2", "poblacion": 200, "prioridad": "Media", "demanda": {"A": 4}}
+  ],
+  "rutas": [
+    {"origen": "C1", "destino": "Z1", "costo": 0, "capacidad": 12},
+    {"origen": "C1", "destino": "Z2", "costo": 0, "capacidad": 8}
+  ]
+}
